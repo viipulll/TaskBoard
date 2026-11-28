@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_marginBottom="10dp"
@@ -26,10 +27,10 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="DEV-104"
                 android:textColor="@color/primary"
                 android:textSize="12sp"
-                android:textStyle="bold" />
+                android:textStyle="bold"
+                tools:text="TB-1A2B" />
 
             <TextView
                 android:id="@+id/tvKanbanPriority"
@@ -38,10 +39,10 @@
                 android:background="@drawable/bg_badge_tertiary"
                 android:paddingHorizontal="8dp"
                 android:paddingVertical="2dp"
-                android:text="High"
                 android:textColor="@color/error"
                 android:textSize="10sp"
-                android:textStyle="bold" />
+                android:textStyle="bold"
+                tools:text="High" />
         </LinearLayout>
 
         <TextView
@@ -49,10 +50,10 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="6dp"
-            android:text="Setup Cloud Firestore Indexes"
             android:textColor="@color/on_surface"
             android:textSize="14sp"
-            android:textStyle="bold" />
+            android:textStyle="bold"
+            tools:text="Task title" />
 
         <TextView
             android:id="@+id/tvKanbanDesc"
@@ -61,9 +62,9 @@
             android:layout_marginTop="4dp"
             android:ellipsize="end"
             android:maxLines="2"
-            android:text="Optimize compound queries for task filters."
             android:textColor="@color/on_surface_variant"
-            android:textSize="12sp" />
+            android:textSize="12sp"
+            tools:text="Task description" />
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -77,9 +78,22 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="Oct 24"
                 android:textColor="@color/on_surface_variant"
-                android:textSize="12sp" />
+                android:textSize="12sp"
+                tools:text="Nov 28, 2026" />
+
+            <TextView
+                android:id="@+id/tvKanbanMoveStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_sync_pill"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="3dp"
+                android:text="Move"
+                android:textColor="@color/primary"
+                android:textSize="10sp"
+                android:textStyle="bold" />
 
             <TextView
                 android:id="@+id/tvKanbanAssignee"
@@ -87,10 +101,10 @@
                 android:layout_height="26dp"
                 android:background="@drawable/bg_badge_tertiary"
                 android:gravity="center"
-                android:text="AC"
                 android:textColor="@color/primary"
                 android:textSize="10sp"
-                android:textStyle="bold" />
+                android:textStyle="bold"
+                tools:text="U" />
         </LinearLayout>
     </LinearLayout>
 </com.google.android.material.card.MaterialCardView>

@@ -40,7 +40,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginStart="6dp"
-                        android:text="LIVE SPRINT"
+                        android:text="LIVE SYNC"
                         android:textColor="@color/tertiary"
                         android:textSize="10sp"
                         android:textStyle="bold" />
@@ -50,7 +50,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="2dp"
-                    android:text="Sprint Alpha Board"
+                    android:text="Personal Task Board"
                     android:textColor="@color/on_surface"
                     android:textSize="18sp"
                     android:textStyle="bold" />
@@ -87,13 +87,63 @@
                 android:id="@+id/etSearchBoard"
                 android:layout_width="match_parent"
                 android:layout_height="44dp"
-                android:hint="Search tasks or #tags..."
+                android:hint="Search tasks by title, description, or priority..."
                 android:textSize="14sp" />
         </com.google.android.material.textfield.TextInputLayout>
+
+        <ProgressBar
+            android:id="@+id/pbBoardLoading"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="16dp"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/layoutBoardError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@color/error_container"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvBoardError"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textColor="@color/on_error_container"
+                android:textSize="13sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnBoardRetry"
+                style="?attr/materialButtonOutlinedStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Retry"
+                android:textAllCaps="false"
+                android:textColor="@color/error" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvBoardEmptyHint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:text="No tasks found. Tap + Add Task to create one."
+            android:textColor="@color/on_surface_variant"
+            android:textSize="13sp"
+            android:visibility="gone" />
     </LinearLayout>
 
-    <!-- Horizontal HorizontalScrollView / ViewPager style Kanban Columns -->
+    <!-- HorizontalScrollView Kanban Columns -->
     <HorizontalScrollView
+        android:id="@+id/horizontalBoardScroll"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
@@ -122,15 +172,17 @@
                     android:paddingBottom="8dp">
 
                     <TextView
+                        android:id="@+id/tvTodoHeader"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="To Do (4)"
+                        android:text="To Do (0)"
                         android:textColor="@color/on_surface"
                         android:textSize="14sp"
                         android:textStyle="bold" />
 
                     <ImageButton
+                        android:id="@+id/btnAddTodoColumn"
                         android:layout_width="32dp"
                         android:layout_height="32dp"
                         android:background="?attr/selectableItemBackgroundBorderless"
@@ -161,15 +213,17 @@
                     android:paddingBottom="8dp">
 
                     <TextView
+                        android:id="@+id/tvInProgressHeader"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="In Progress (3)"
+                        android:text="In Progress (0)"
                         android:textColor="@color/on_surface"
                         android:textSize="14sp"
                         android:textStyle="bold" />
 
                     <ImageButton
+                        android:id="@+id/btnAddInProgressColumn"
                         android:layout_width="32dp"
                         android:layout_height="32dp"
                         android:background="?attr/selectableItemBackgroundBorderless"
@@ -183,7 +237,7 @@
                     android:layout_height="match_parent" />
             </LinearLayout>
 
-            <!-- Column 3: COMPLETED -->
+            <!-- Column 3: DONE -->
             <LinearLayout
                 android:layout_width="300dp"
                 android:layout_height="match_parent"
@@ -199,15 +253,17 @@
                     android:paddingBottom="8dp">
 
                     <TextView
+                        android:id="@+id/tvCompletedHeader"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="Completed (8)"
+                        android:text="Done (0)"
                         android:textColor="@color/on_surface"
                         android:textSize="14sp"
                         android:textStyle="bold" />
 
                     <ImageButton
+                        android:id="@+id/btnAddCompletedColumn"
                         android:layout_width="32dp"
                         android:layout_height="32dp"
                         android:background="?attr/selectableItemBackgroundBorderless"

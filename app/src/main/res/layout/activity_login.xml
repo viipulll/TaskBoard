@@ -31,9 +31,8 @@
                 <ImageView
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
-                    android:padding="8dp"
-                    android:src="@drawable/ic_board"
-                    app:tint="@color/primary" />
+                    android:padding="2dp"
+                    android:src="@drawable/ic_taskboard_logo" />
             </com.google.android.material.card.MaterialCardView>
 
             <TextView
@@ -106,8 +105,8 @@
                         android:id="@+id/etEmail"
                         android:layout_width="match_parent"
                         android:layout_height="50dp"
+                        android:hint="Enter your email"
                         android:inputType="textEmailAddress"
-                        android:text="alex.chen@workplace.io"
                         android:textColor="@color/on_surface"
                         android:textSize="14sp" />
                 </com.google.android.material.textfield.TextInputLayout>
@@ -140,8 +139,8 @@
                         android:id="@+id/etPassword"
                         android:layout_width="match_parent"
                         android:layout_height="50dp"
+                        android:hint="Enter your password"
                         android:inputType="textPassword"
-                        android:text="SuperSecurePass"
                         android:textColor="@color/on_surface"
                         android:textSize="14sp" />
                 </com.google.android.material.textfield.TextInputLayout>
@@ -177,6 +176,23 @@
                         android:textSize="12sp"
                         android:textStyle="bold" />
                 </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvLoginError"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:textColor="@color/error"
+                    android:textSize="13sp"
+                    android:visibility="gone" />
+
+                <ProgressBar
+                    android:id="@+id/progressLogin"
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="12dp"
+                    android:visibility="gone" />
 
                 <!-- Sign In Button -->
                 <com.google.android.material.button.MaterialButton

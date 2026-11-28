@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Rounded square indigo brand container -->
+    <path android:pathData="M12,2 H36 A10,10 0 0 1 46,12 V36 A10,10 0 0 1 36,46 H12 A10,10 0 0 1 2,36 V12 A10,10 0 0 1 12,2 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="46"
+                android:endY="46"
+                android:startX="2"
+                android:startY="2"
+                android:type="linear">
+                <item
+                    android:color="#6E66F3"
+                    android:offset="0.0" />
+                <item
+                    android:color="#493EC2"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- White inner Kanban board -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M15,10 H33 A5,5 0 0 1 38,15 V33 A5,5 0 0 1 33,38 H15 A5,5 0 0 1 10,33 V15 A5,5 0 0 1 15,10 Z" />
+
+    <!-- Column 1: To Do -->
+    <path
+        android:fillColor="#635BDB"
+        android:pathData="M16,15 H17 A1.5,1.5 0 0 1 18.5,16.5 V31.5 A1.5,1.5 0 0 1 17,33 H16 A1.5,1.5 0 0 1 14.5,31.5 V16.5 A1.5,1.5 0 0 1 16,15 Z" />
+
+    <!-- Column 2: In Progress -->
+    <path
+        android:fillColor="#8C86F5"
+        android:pathData="M23.5,15 H24.5 A1.5,1.5 0 0 1 26,16.5 V24.5 A1.5,1.5 0 0 1 24.5,26 H23.5 A1.5,1.5 0 0 1 22,24.5 V16.5 A1.5,1.5 0 0 1 23.5,15 Z" />
+
+    <!-- Column 3: Done -->
+    <path
+        android:fillColor="#00A870"
+        android:pathData="M31,15 H32 A1.5,1.5 0 0 1 33.5,16.5 V27.5 A1.5,1.5 0 0 1 32,29 H31 A1.5,1.5 0 0 1 29.5,27.5 V16.5 A1.5,1.5 0 0 1 31,15 Z" />
+
+    <!-- Checkmark badge -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M27.5,34.5 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+    <path
+        android:fillColor="#00B87C"
+        android:pathData="M29,34.5 a5.5,5.5 0 1,0 11,0 a5.5,5.5 0 1,0 -11,0" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M31.9,34.6 L33.8,36.5 L37.3,32.7"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="1.6" />
+</vector>

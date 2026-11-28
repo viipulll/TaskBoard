@@ -40,9 +40,8 @@
             <ImageView
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
-                android:padding="16dp"
-                android:src="@drawable/ic_board"
-                app:tint="@color/primary" />
+                android:padding="10dp"
+                android:src="@drawable/ic_taskboard_logo" />
         </com.google.android.material.card.MaterialCardView>
 
         <TextView
@@ -103,7 +102,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Sprint Alpha"
+                        android:text="Personal Cloud Workspace"
                         android:textColor="@color/on_surface"
                         android:textSize="14sp"
                         android:textStyle="bold" />
@@ -115,7 +114,7 @@
                     android:background="@drawable/bg_badge_tertiary"
                     android:paddingHorizontal="8dp"
                     android:paddingVertical="4dp"
-                    android:text="12 Active"
+                    android:text="Live Sync"
                     android:textColor="@color/tertiary"
                     android:textSize="12sp"
                     android:textStyle="bold" />

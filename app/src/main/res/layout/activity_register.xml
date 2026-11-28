@@ -25,8 +25,9 @@
                 android:layout_width="40dp"
                 android:layout_height="40dp"
                 android:background="?attr/selectableItemBackgroundBorderless"
-                android:src="@drawable/ic_board"
-                app:tint="@color/on_surface" />
+                android:padding="4dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_taskboard_logo" />
 
             <TextView
                 android:layout_width="0dp"
@@ -110,7 +111,8 @@
                         android:id="@+id/etFullName"
                         android:layout_width="match_parent"
                         android:layout_height="50dp"
-                        android:text="Alex Chen"
+                        android:hint="Enter your full name"
+                        android:inputType="textPersonName|textCapWords"
                         android:textColor="@color/on_surface"
                         android:textSize="14sp" />
                 </com.google.android.material.textfield.TextInputLayout>
@@ -142,8 +144,8 @@
                         android:id="@+id/etWorkEmail"
                         android:layout_width="match_parent"
                         android:layout_height="50dp"
+                        android:hint="Enter your email"
                         android:inputType="textEmailAddress"
-                        android:text="alex.chen@company.com"
                         android:textColor="@color/on_surface"
                         android:textSize="14sp" />
                 </com.google.android.material.textfield.TextInputLayout>
@@ -176,8 +178,8 @@
                         android:id="@+id/etPasswordReg"
                         android:layout_width="match_parent"
                         android:layout_height="50dp"
+                        android:hint="At least 6 characters"
                         android:inputType="textPassword"
-                        android:text="SuperSecurePass2025"
                         android:textColor="@color/on_surface"
                         android:textSize="14sp" />
                 </com.google.android.material.textfield.TextInputLayout>
@@ -192,6 +194,23 @@
                     android:text="I agree to the Terms of Service and Privacy Policy."
                     android:textColor="@color/on_surface_variant"
                     android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/tvRegisterError"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:textColor="@color/error"
+                    android:textSize="13sp"
+                    android:visibility="gone" />
+
+                <ProgressBar
+                    android:id="@+id/progressRegister"
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="12dp"
+                    android:visibility="gone" />
 
                 <!-- Register Button -->
                 <com.google.android.material.button.MaterialButton

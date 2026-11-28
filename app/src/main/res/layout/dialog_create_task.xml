@@ -65,7 +65,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="DESTINATION BOARD"
+                    android:text="WORKSPACE"
                     android:textColor="@color/on_surface_variant"
                     android:textSize="10sp"
                     android:textStyle="bold" />
@@ -73,7 +73,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Sprint Alpha • Sprint 14"
+                    android:text="Personal Task Board"
                     android:textColor="@color/on_surface"
                     android:textSize="14sp"
                     android:textStyle="bold" />
@@ -142,6 +142,45 @@
                 android:textSize="14sp" />
         </com.google.android.material.textfield.TextInputLayout>
 
+        <!-- Due Date Selection -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Due Date"
+            android:textColor="@color/on_surface_variant"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/layoutDueDatePicker"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="6dp"
+            android:background="@color/surface_container_low"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="14dp">
+
+            <TextView
+                android:id="@+id/tvDueDateValue"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="No due date"
+                android:textColor="@color/on_surface"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/btnSelectDueDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Choose"
+                android:textColor="@color/primary"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
         <!-- Column Status Selection -->
         <TextView
             android:layout_width="wrap_content"
@@ -191,7 +230,7 @@
                 android:layout_height="44dp"
                 android:layout_marginStart="4dp"
                 android:layout_weight="1"
-                android:text="Completed"
+                android:text="Done"
                 android:textAllCaps="false"
                 android:textSize="12sp"
                 app:cornerRadius="10dp" />
@@ -251,6 +290,23 @@
                 android:textSize="12sp"
                 app:cornerRadius="10dp" />
         </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvCreateTaskError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="@color/error"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+        <ProgressBar
+            android:id="@+id/pbCreateTask"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="12dp"
+            android:visibility="gone" />
 
         <!-- Create Task Button -->
         <com.google.android.material.button.MaterialButton
